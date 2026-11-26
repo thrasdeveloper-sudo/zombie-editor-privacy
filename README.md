@@ -1,2 +1,2 @@
-# zombie-editor-privacy
-Pagina de politica de privacidad - Zombie Editor (com.thrasdev.zombiewallpapers.editor)
+Pagina de politica de privacidad - Zombie Editor
+https://thrasdeveloper-sudo.github.io/zombie-editor-privacy/
